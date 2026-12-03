@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://richmarketing.co.kr/sitemap.xml
+Sitemap: https://richmarketing.kr/sitemap.xml
